@@ -29,7 +29,7 @@
 <rect x="850" y="100" width="290" height="235" rx="28" fill="#07101f" fill-opacity=".34" stroke="#fff" stroke-opacity=".3" filter="url(#shadow)"/>
 <text x="95" y="170" font-family="Segoe UI,Arial" font-size="40" font-weight="700" fill="url(#txt)">Arun Kumar Rout</text>
 <text x="95" y="203" font-family="Segoe UI,Arial" font-size="18" fill="#e0f2fe">DevOps &amp; Cloud Engineer</text>
-<text x="95" y="237" font-family="Consolas,monospace" font-size="14" fill="#67e8f9">AWS  •  Azure  •  Kubernetes  •  Terraform  •  CI/CD</text>
+<text x="95" y="237" font-family="Consolas,monospace" font-size="14" fill="#67e8f9">AWS  •  Azure  •  GCP •  Kubernetes  •  Terraform  •  CI/CD</text>
 <g font-family="Segoe UI,Arial" font-size="12">
 <g fill="#0b1630" stroke="#94a3b8" stroke-opacity=".65">
 <rect x="95" y="262" width="105" height="31" rx="15"/><rect x="210" y="262" width="108" height="31" rx="15"/>
