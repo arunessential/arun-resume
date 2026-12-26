@@ -39,7 +39,7 @@
 <g fill="#e2e8f0"><text x="120" y="282">AWS</text><text x="235" y="282">Azure</text><text x="351" y="282">Kubernetes</text><text x="493" y="282">Terraform</text><text x="612" y="282">CI/CD</text></g>
 </g>
 <text x="880" y="138" font-family="Consolas,monospace" font-size="11" fill="#22d3ee">SYSTEM.STATUS</text>
-<text x="880" y="181" font-family="Segoe UI,Arial" font-size="31" font-weight="700" fill="#fff">5.4+</text>
+<text x="880" y="181" font-family="Segoe UI,Arial" font-size="31" font-weight="700" fill="#fff">2.7+</text>
 <text x="880" y="201" font-family="Segoe UI,Arial" font-size="12" fill="#a9b7c6">years experience</text>
 <line x1="880" y1="218" x2="1110" y2="218" stroke="#fff" stroke-opacity=".16"/>
 <text x="880" y="256" font-family="Segoe UI,Arial" font-size="25" font-weight="700" fill="#fff">AWS • K8s</text>
